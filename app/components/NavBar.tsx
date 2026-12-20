@@ -59,10 +59,10 @@ export default function NavBar() {
               <CloudIcon className="w-5 h-5" />
             </div>
             <div className="leading-tight">
-              <span className="font-bold text-base tracking-tight text-white block">
+              <span className="font-bold text-base tracking-tight text-white block whitespace-nowrap">
                 AWS <span className="text-[#ff9900]">CLF-C02</span>
               </span>
-              <span className="text-[11px] text-slate-400 hidden sm:block">
+              <span className="text-[11px] text-slate-400 hidden lg:block whitespace-nowrap">
                 Cloud Practitioner Prep
               </span>
             </div>
@@ -76,7 +76,7 @@ export default function NavBar() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`relative flex items-center gap-2 px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  className={`relative flex items-center gap-2 px-3.5 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                     active
                       ? "bg-white/10 text-[#ff9900]"
                       : "text-slate-300 hover:text-white hover:bg-white/5"
