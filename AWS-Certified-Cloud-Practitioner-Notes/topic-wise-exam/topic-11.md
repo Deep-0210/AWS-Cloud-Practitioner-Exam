@@ -60,6 +60,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 7. A company needs to track resource changes using the API call history. Which AWS service can help the company achieve this goal?
@@ -259,7 +261,10 @@
     - D. Request and wait for approval from AWS support, and then conduct testing.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: D
+      Correct answer: B
+
+      Explanation:
+      - AWS no longer requires prior AWS Support approval for penetration testing on standard permitted services (such as EC2, RDS, Lambda, and CloudFront); only internal authorization is needed.
     </details>
 
 27. Which AWS service or feature can be used to monitor CPU usage?
@@ -361,6 +366,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 37. Which AWS service is used to track record, and audit configuration changes made to AWS resources?
@@ -801,6 +808,8 @@
 
     Explanation: <https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/>
 
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 65. What is the best resource for a user to find compliance-related information and reports about AWS?

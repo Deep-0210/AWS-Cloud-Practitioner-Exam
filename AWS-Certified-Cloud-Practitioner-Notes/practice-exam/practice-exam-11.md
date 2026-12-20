@@ -90,13 +90,13 @@ layout: exam
     </details>
 
 9. Why is it beneficial to use Elastic Load Balancers with applications?
-    - A. They allow for the conversion from Application Load.
-    - B. Balancers to Classic Load Balancers.
-    - C. They are capable of handling constant changes in network traffic patterns.
-    - D. They automatically adjust capacity. They are provided at no charge to users.
+    - A. They allow for the conversion from Application Load Balancers to Classic Load Balancers.
+    - B. They are capable of handling constant changes in network traffic patterns.
+    - C. They automatically adjust capacity.
+    - D. They are provided at no charge to users.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: C
+      Correct answer: B
     </details>
 
 10. Which is the MINIMUM AWS Support plan that allows for one-hour target response time for support cases?
@@ -320,6 +320,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: Concierge Support is now included in both AWS Enterprise and AWS Enterprise On-Ramp Support plans.
     </details>
 
 32. A company will be moving from an on-premises data center to the AWS Cloud. What would be one financial difference after the move?
@@ -377,7 +379,7 @@ layout: exam
     - B. Amazon S3.
     - C. Amazon Elastic File System (EFS).
     - D. Amazon Glacier.
-    - E. Amazom CloudFront.
+    - E. Amazon CloudFront.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B, E
@@ -402,6 +404,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 40. Which AWS service provides a customized view of the health of specific AWS services that power a customer’s workloads running on AWS?
@@ -412,6 +416,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 41. One of the advantages to moving infrastructure from an on-premises data center to the AWS Cloud is:
@@ -432,6 +438,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: D
+
+      CLF-C02 Note: AWS Discussion Forums were replaced by AWS re:Post.
     </details>
 
 43. How can a user protect against AWS service disruptions if a natural disaster affects an entire geographic area?
@@ -483,6 +491,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 48. Which disaster recovery scenario offers the lowest probability of down time?

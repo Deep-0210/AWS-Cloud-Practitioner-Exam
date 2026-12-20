@@ -204,6 +204,8 @@ layout: exam
 
     Reference: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 13. Which principles are used to architect applications for reliability on the AWS Cloud? (Choose two.)
@@ -484,6 +486,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 30. What is the value of using third-party software from AWS Marketplace instead of installing third-party software on Amazon EC2? (Choose two.)

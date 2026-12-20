@@ -414,6 +414,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 41. Which AWS service or feature can be used to call AWS Services from different programming languages?

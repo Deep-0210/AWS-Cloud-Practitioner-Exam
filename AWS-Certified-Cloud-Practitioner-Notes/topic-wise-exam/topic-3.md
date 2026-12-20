@@ -1667,7 +1667,11 @@
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct Answer: C
+    Correct Answer: A
+
+    Explanation:
+    - Adding department-specific tags to each resource and using AWS Cost Allocation Tags is the recommended way to separate and track costs by department.
+    - Tags provide granular cost tracking without the overhead of managing multiple AWS accounts.
 
     </details>
 

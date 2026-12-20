@@ -377,6 +377,8 @@ layout: exam
     - <https://docs.aws.amazon.com/codedeploy/latest/userguide/instances-on-premises.html>
     - <https://aws.amazon.com/blogs/aws/opsworks-on-prem-and-existing-instances/>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 23. Which Amazon EC2 pricing model adjusts based on supply and demand of EC2 instances?

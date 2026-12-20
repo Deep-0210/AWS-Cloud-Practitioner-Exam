@@ -123,6 +123,8 @@ layout: exam
 
     Correct Answer: B
 
+
+      CLF-C02 Note: Since 2019, AWS no longer requires a Penetration Testing Request Form or prior AWS approval for standard permitted services (EC2, RDS, Lambda, CloudFront, etc.).
     </details>
 
 11. A user needs to automatically discover, classify, and protect sensitive data stored in Amazon S3. <br/> Which AWS service can meet these requirements?
@@ -498,6 +500,8 @@ layout: exam
 
     Explanation: <https://docs.aws.amazon.com/pricing-calculator/latest/userguide/aws-pc.pdf>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 39. Which are benefits of using Amazon RDS over Amazon EC2 when running relational databases on AWS? (Choose two.)

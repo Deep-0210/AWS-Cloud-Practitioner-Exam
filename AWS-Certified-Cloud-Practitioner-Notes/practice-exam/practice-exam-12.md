@@ -299,6 +299,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 30. Where are AWS compliance documents, such as an SOC 1 report, located?
@@ -383,6 +385,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B, C
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 38. What is an example of agility in the AWS Cloud?

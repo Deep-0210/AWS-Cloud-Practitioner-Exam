@@ -42,11 +42,11 @@ layout: exam
     - D. 3 hours for the Linux instance and 4 hours, 23 minutes and 7 seconds for the CentOS instance.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: C
+      Correct answer: B
 
       Explanation:
       - Pricing is per instance-hour consumed for each instance, from the time an instance is launched until it is terminated or stopped.
-      - Each partial instance-hour consumed will be billed per-second for Linux, Windows, Windows with SQL Enterprise, Windows with SQL Standard, and Windows with SQL Web Instances, and as a full hour for all other instance types.
+      - Each partial instance-hour consumed is billed per-second (with a 60-second minimum) for Linux instances (including Amazon Linux and CentOS).
     </details>
 
 5. What is the AWS Support feature that allows customers to manage support cases programmatically?
@@ -354,6 +354,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 35. A customer is seeking to store objects in their AWS environment and to make those objects downloadable over the internet. Which AWS Service can be used to accomplish this?

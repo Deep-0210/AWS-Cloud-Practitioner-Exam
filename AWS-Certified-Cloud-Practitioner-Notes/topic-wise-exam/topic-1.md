@@ -461,6 +461,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B
+
+      CLF-C02 Note: AWS Server Migration Service (SMS) was deprecated and replaced by AWS Application Migration Service (AWS MGN).
     </details>
 
 46. Which of the following is a cloud computing deployment model that connects infrastructure and applications between cloud-based resources and existing resources not located in the cloud?
@@ -481,6 +483,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: CloudEndure Disaster Recovery was retired and replaced by AWS Elastic Disaster Recovery (AWS DRS).
     </details>
 
 48. Who from the following will get the largest discount?
@@ -790,6 +794,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: Enterprise On-Ramp (added later) also includes 1 Infrastructure Event Management (IEM) engagement per year at no extra cost.
     </details>
 
 78. How does AWS shorten the time to provision IT resources?
@@ -884,13 +890,13 @@
     </details>
 
 87. Why is it beneficial to use Elastic Load Balancers with applications?
-    - A. They allow for the conversion from Application Load.
-    - B. Balancers to Classic Load Balancers.
-    - C. They are capable of handling constant changes in network traffic patterns.
-    - D. They automatically adjust capacity. They are provided at no charge to users.
+    - A. They allow for the conversion from Application Load Balancers to Classic Load Balancers.
+    - B. They are capable of handling constant changes in network traffic patterns.
+    - C. They automatically adjust capacity.
+    - D. They are provided at no charge to users.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: C
+      Correct answer: B
     </details>
 
 88. Which is the MINIMUM AWS Support plan that allows for one-hour target response time for support cases?
@@ -1837,6 +1843,8 @@
 
     Correct Answer: B
 
+
+      CLF-C02 Note: Since 2019, AWS no longer requires a Penetration Testing Request Form or prior AWS approval for standard permitted services (EC2, RDS, Lambda, CloudFront, etc.).
     </details>
 
 159. Which AWS cloud architecture principle states that systems should reduce interdependencies?
@@ -1859,7 +1867,11 @@
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct Answer: D
+    Correct Answer: A
+
+    Explanation:
+    - Elasticity refers to the ability to automatically scale resources up AND down to meet variable demand.
+    - Scalability refers to the ability of a system to handle increased load, typically by scaling up (vertical) or out (horizontal).
 
     </details>
 

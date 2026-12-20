@@ -489,9 +489,12 @@ layout: exam
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct Answer: A
+    Correct Answer: D
 
-    Explanation: <https://aws.amazon.com/blogs/aws/category/auto-scaling/>
+    Explanation:
+    - AWS Lambda is serverless compute that automatically scales code execution in response to incoming requests without requiring capacity planning decisions.
+
+    Reference: <https://aws.amazon.com/lambda/>
 
     </details>
 
@@ -507,6 +510,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/plans/>
 
+
+      CLF-C02 Note: Concierge Support is now included in both AWS Enterprise and AWS Enterprise On-Ramp Support plans.
     </details>
 
 35. A company wants to migrate a MySQL database to AWS but does not have the budget for Database Administrators to handle routine tasks including provisioning, patching, and performing backups. <br/> Which AWS service will support this use case?
@@ -587,6 +592,8 @@ layout: exam
     Explanation:
     <https://docs.aws.amazon.com/migrationhub/latest/ug/hub-api.pdf> (26)
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 40. Which AWS service helps users meet contractual and regulatory compliance requirements for data security by using dedicated hardware appliances within the AWS Cloud?

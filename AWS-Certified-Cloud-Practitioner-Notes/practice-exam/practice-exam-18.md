@@ -30,6 +30,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/faqs/>
 
+
+      CLF-C02 Note: AWS Discussion Forums were replaced by AWS re:Post.
     </details>
 
 3. Which of the following are pillars of the AWS Well-Architected Framework? (Choose two.)
@@ -87,6 +89,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/knowledge-center/estimating-aws-resource-costs/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 7. A company wants to migrate its applications to a VPC on AWS. These applications will need to access on-premises resources. <br/> What combination of actions will enable the company to accomplish this goal? (Choose two.)

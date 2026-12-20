@@ -126,6 +126,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B
+
+      CLF-C02 Note: AWS Server Migration Service (SMS) was deprecated and replaced by AWS Application Migration Service (AWS MGN).
     </details>
 
 13. What are some key benefits of using AWS CloudFormation? (Choose TWO)
@@ -157,6 +159,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: CloudEndure Disaster Recovery was retired and replaced by AWS Elastic Disaster Recovery (AWS DRS).
     </details>
 
 16. Which of the following S3 storage classes is most appropriate to host static assets for a popular e-commerce website with stable access patterns?
@@ -318,7 +322,10 @@ layout: exam
     - D. AWS TCO Calculator.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: D
+      Correct answer: B
+
+      Explanation:
+      - AWS retired the legacy AWS TCO Calculator and replaced it with AWS Pricing Calculator (and AWS Migration Evaluator for large-scale migration assessments).
     </details>
 
 32. Which of the following services provide real-time auditing for compliance and vulnerabilities? (Choose TWO)
@@ -340,6 +347,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 34. An organization uses a hybrid cloud architecture to run their business. Which AWS service enables them to deploy their applications to any AWS or on-premises server?

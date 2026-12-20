@@ -20,6 +20,8 @@ layout: exam
 
     Reference: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 2. Which of the following provides the ability to share the cost benefits of Reserved Instances across AWS accounts?
@@ -637,6 +639,8 @@ layout: exam
 
     Reference: <https://awstcocalculator.com>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 37. Which AWS service provides a secure, fast, and cost-effective way to migrate or transport exabyte-scale datasets into AWS?
@@ -657,6 +661,8 @@ layout: exam
 
     Reference: <https://aws.amazon.com/about-aws/whats-new/2016/11/move-exabyte-scale-data-sets-with>- aws-snowmobile/
 
+
+      CLF-C02 Note: AWS Snowmobile was discontinued in 2024; current large-scale transfer options are AWS Snowball Edge, AWS DataSync, and AWS Direct Connect.
     </details>
 
 38. Which of the following BEST describe the AWS pricing model? (Choose two.)

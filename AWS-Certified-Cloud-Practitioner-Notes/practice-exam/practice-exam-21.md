@@ -59,6 +59,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/opsworks/>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 5. Which tool is best suited for combining the billing of AWS accounts that were previously independent from one another?
@@ -87,6 +89,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 7. Which AWS services can be used to provide network connectivity between an on-premises network and a VPC? (Choose two.)
@@ -203,6 +207,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/>
 
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 15. Which AWS hybrid storage service enables a user's on-premises applications to seamlessly use AWS Cloud storage?
@@ -330,6 +336,8 @@ layout: exam
 
     Explanation: <https://blog.newrelic.com/engineering/best-cloud-infrastructure-automation-tools/>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 24. Which AWS service enables users to create copies of resources across AWS Regions?

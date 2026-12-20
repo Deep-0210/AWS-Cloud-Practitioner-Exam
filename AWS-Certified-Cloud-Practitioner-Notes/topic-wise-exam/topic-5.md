@@ -101,6 +101,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Snowmobile was discontinued in 2024; current large-scale transfer options are AWS Snowball Edge, AWS DataSync, and AWS Direct Connect.
     </details>
 
 11. A company plans to migrate a large amount of archived data to AWS. The archived data must be maintained for a period of 5 years and must be retrievable within 5 hours of a request. What is the most cost-effective AWS storage service to use?
@@ -286,6 +288,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: Renamed to Amazon S3 Glacier. S3 Glacier Instant Retrieval now offers millisecond retrieval; S3 Glacier Flexible Retrieval and Deep Archive require minutes to hours.
     </details>
 
 29. What is the maximum amount of data that can be stored in S3 in a single AWS account?
@@ -406,7 +410,7 @@
     - B. Amazon S3.
     - C. Amazon Elastic File System (EFS).
     - D. Amazon Glacier.
-    - E. Amazom CloudFront.
+    - E. Amazon CloudFront.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B, E
@@ -519,6 +523,8 @@
 
     Reference: <https://aws.amazon.com/about-aws/whats-new/2016/11/move-exabyte-scale-data-sets-with>- aws-snowmobile/
 
+
+      CLF-C02 Note: AWS Snowmobile was discontinued in 2024; current large-scale transfer options are AWS Snowball Edge, AWS DataSync, and AWS Direct Connect.
     </details>
 
 48. Which of the following is an AWS database service?

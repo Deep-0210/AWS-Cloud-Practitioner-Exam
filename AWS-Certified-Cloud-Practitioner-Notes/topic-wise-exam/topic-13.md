@@ -18,6 +18,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: Amazon Elastic Transcoder was discontinued in November 2025 and replaced by AWS Elemental MediaConvert.
     </details>
 
 3. What time-savings advantage is offered with the use of Amazon Rekognition?

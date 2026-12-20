@@ -149,7 +149,10 @@
     - D. AWS Pricing Calculator.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: B
+      Correct answer: D
+
+      Explanation:
+      - AWS retired the legacy AWS TCO Calculator and consolidated cost estimation and on-premises vs. AWS comparisons into AWS Pricing Calculator (and AWS Migration Evaluator for migration business cases).
     </details>
 
 16. What is the AWS tool that can help a company visualize their AWS spending in the last few months?
@@ -275,7 +278,10 @@
     - D. AWS TCO Calculator.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: D
+      Correct answer: B
+
+      Explanation:
+      - AWS retired the legacy AWS TCO Calculator and replaced it with AWS Pricing Calculator (and AWS Migration Evaluator for large-scale migration assessments).
     </details>
 
 28. Which statement best describes the AWS Pay-As-You-Go pricing model?
@@ -337,6 +343,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 34. A company is migrating production workloads to AWS, and they are concerned about cost management across different departments. Which option should the company implement to categorize and track AWS spending?
@@ -535,6 +543,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B, C, D
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 53. A user wants guidance on possible savings when migrating from on-premises to AWS. Which tool is suitable for this scenario?
@@ -545,6 +555,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 54. The use of what AWS feature or service allows companies to track and categorize spending on a detailed level?
@@ -638,6 +650,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: Concierge Support is now included in both AWS Enterprise and AWS Enterprise On-Ramp Support plans.
     </details>
 
 63. When performing a cost analysis that supports physical isolation of a customer workload, which compute hosting model should be accounted for in the Total Cost of Ownership (TCO)?
@@ -658,6 +672,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 65. How can an AWS user with an AWS Basic Support plan obtain technical assistance from AWS?
@@ -668,6 +684,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: D
+
+      CLF-C02 Note: AWS Discussion Forums were replaced by AWS re:Post.
     </details>
 
 66. Which AWS service provides alerts when an AWS event may impact a company’s AWS resources?
@@ -678,6 +696,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 67. One benefit of On-Demand Amazon Elastic Compute Cloud (Amazon EC2) pricing is:
@@ -718,6 +738,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 71. What are the advantages of the AWS Cloud (Select TWO)
@@ -861,6 +883,8 @@
 
     Reference: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 81. A company has multiple AWS accounts and wants to simplify and consolidate its billing process. <br/>Which AWS service will achieve this?
@@ -992,6 +1016,8 @@
 
     Reference: <https://awstcocalculator.com>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 88. Which of the following BEST describe the AWS pricing model? (Choose two.)
@@ -1101,11 +1127,11 @@
 
     <details markdown=1><summary markdown="span">Answer</summary>
 
-    Correct Answer: C
+    Correct Answer: B
 
     Explanation:
-    - To forecast your costs, use the AWS Cost Explorer.
-    - Use cost allocation tags to divide your resources into groups, and then estimate the costs for each group.
+    - The AWS Simple Monthly Calculator (now replaced by AWS Pricing Calculator) is designed to estimate costs for new projects before any resources are deployed.
+    - AWS Cost Explorer requires existing usage data and is better for analyzing past/current spending, not estimating brand-new projects.
 
     Reference: <https://aws.amazon.com/premiumsupport/knowledge-center/estimating-aws-resource-costs/>
 
@@ -1127,6 +1153,8 @@
 
     Reference: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 96. Which tool can be used to compare the costs of running a web application in a traditional hosting environment to running it on AWS?
@@ -1141,6 +1169,8 @@
 
     Explanation: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 97. What AWS service would be used to centrally manage AWS access policies across multiple accounts?
@@ -1227,6 +1257,8 @@
 
     Explanation: <https://aws.amazon.com/premiumsupport/knowledge-center/estimating-aws-resource-costs/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 102. A company wants to build its new application workloads in the AWS Cloud instead of using on-premises resources. <br/> What expense can be reduced using the AWS Cloud?
@@ -1375,6 +1407,8 @@
     Explanation:
     <https://docs.aws.amazon.com/migrationhub/latest/ug/hub-api.pdf> (26)
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 112. Which features or services can be used to monitor costs and expenses for an AWS account? (Choose two.)
@@ -1458,6 +1492,8 @@
 
     Explanation: <https://aws.amazon.com/blogs/aws/estimate-your-c/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 118. A user who wants to get help with billing and reactivate a suspended account should submit an account and billing request to:
@@ -1563,6 +1599,8 @@
 
     Explanation: <https://aws.amazon.com/tco-calculator/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 125. Which AWS service or feature helps restrict the AWS services, resources, and individual API actions the users and roles in each member account can access?
@@ -1790,6 +1828,8 @@
 
     Explanation: <https://docs.aws.amazon.com/pricing-calculator/latest/userguide/aws-pc.pdf>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 142. A user has a stateful workload that will run on Amazon EC2 for the next 3 years. <br/> What is the MOST cost-effective pricing model for this workload?
@@ -1887,6 +1927,8 @@
 
     Explanation: <https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/>
 
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 149. What are the benefits of consolidated billing for AWS Cloud services? (Choose two.)

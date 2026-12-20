@@ -71,6 +71,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/plans/>
 
+
+      CLF-C02 Note: Enterprise On-Ramp (added later) also includes 1 Infrastructure Event Management (IEM) engagement per year at no extra cost.
     </details>
 
 5. Which AWS service can serve a static website?
@@ -415,6 +417,8 @@ layout: exam
 
     Reference: <https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/>
 
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 24. Which of the following are categories of AWS Trusted Advisor? (Select TWO.)
@@ -469,6 +473,8 @@ layout: exam
 
     Reference: <https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ce-forecast.html>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 27. Which is the MINIMUM AWS Support plan that provides technical support through phone calls?

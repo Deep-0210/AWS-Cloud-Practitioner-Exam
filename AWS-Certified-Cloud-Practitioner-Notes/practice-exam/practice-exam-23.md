@@ -29,6 +29,8 @@ layout: exam
 
     Explanation: <https://d0.awsstatic.com/whitepapers/overview-of-deployment-options-on-aws.pdf>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 3. Which AWS service can be used to provide an on-demand, cloud-based contact center?
@@ -308,6 +310,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/>
 
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 23. Which of the following is the customer's responsibility when using Amazon RDS?

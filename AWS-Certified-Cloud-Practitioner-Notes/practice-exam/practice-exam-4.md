@@ -65,6 +65,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Snowmobile was discontinued in 2024; current large-scale transfer options are AWS Snowball Edge, AWS DataSync, and AWS Direct Connect.
     </details>
 
 7. A company plans to migrate a large amount of archived data to AWS. The archived data must be maintained for a period of 5 years and must be retrievable within 5 hours of a request. What is the most cost-effective AWS storage service to use?
@@ -373,7 +375,10 @@ layout: exam
     - D. AWS Pricing Calculator.
 
     <details markdown=1><summary markdown='span'>Answer</summary>
-      Correct answer: B
+      Correct answer: D
+
+      Explanation:
+      - AWS retired the legacy AWS TCO Calculator and consolidated cost estimation and on-premises vs. AWS comparisons into AWS Pricing Calculator (and AWS Migration Evaluator for migration business cases).
     </details>
 
 37. Which of the following activities supports the Operational Excellence pillar of the AWS Well-Architected Framework?

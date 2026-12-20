@@ -80,6 +80,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 9. Which of the following AWS services uses Puppet to automate how EC2 instances are configured?
@@ -90,6 +92,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 10. Which of the following strategies help analyze costs in AWS?
@@ -203,6 +207,8 @@
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: B, C
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 21. An administrator needs to rapidly deploy a popular IT solution and start using it immediately. <br/> Where can the administrator find assistance?
@@ -404,6 +410,8 @@
 
     Explanation: <https://aws.amazon.com/opsworks/>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 33. Which AWS services can be used as infrastructure automation tools? (Choose two.)
@@ -419,6 +427,8 @@
 
     Explanation: <https://blog.newrelic.com/engineering/best-cloud-infrastructure-automation-tools/>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 34. Which AWS service enables users to create copies of resources across AWS Regions?
@@ -460,6 +470,8 @@
 
     Explanation: <https://d0.awsstatic.com/whitepapers/overview-of-deployment-options-on-aws.pdf>
 
+
+      CLF-C02 Note: AWS OpsWorks reached End of Life in May 2024; current CLF-C02 automation/deployment services include AWS Systems Manager, AWS CloudFormation, Elastic Beanstalk, and CodeDeploy.
     </details>
 
 37. A user has limited knowledge of AWS services, but wants to quickly deploy a scalable Node.js application in the AWS Cloud. <br/> Which service should be used to deploy the application?

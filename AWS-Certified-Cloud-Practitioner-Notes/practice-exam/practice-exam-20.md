@@ -473,6 +473,8 @@ layout: exam
 
     Explanation: <https://aws.amazon.com/blogs/aws/estimate-your-c/>
 
+
+      CLF-C02 Note: AWS Simple Monthly Calculator and AWS TCO Calculator have been retired and replaced by AWS Pricing Calculator (and AWS Migration Evaluator for migration TCO).
     </details>
 
 34. Who is responsible for patching the guest operating system for Amazon RDS?

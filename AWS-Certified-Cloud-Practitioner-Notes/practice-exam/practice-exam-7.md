@@ -402,6 +402,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: A
+
+      CLF-C02 Note: Amazon Elastic Transcoder was discontinued in November 2025 and replaced by AWS Elemental MediaConvert.
     </details>
 
 40. What are the benefits of the AWS Organizations service? (Choose TWO)
@@ -484,6 +486,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: AWS Service Health Dashboard and Personal Health Dashboard were unified into the AWS Health Dashboard.
     </details>
 
 48. Which of the following procedures can reduce latency when your end users are retrieving data? (Choose TWO)

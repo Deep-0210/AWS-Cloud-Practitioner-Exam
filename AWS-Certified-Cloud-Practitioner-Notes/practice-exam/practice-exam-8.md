@@ -208,6 +208,8 @@ layout: exam
 
     <details markdown=1><summary markdown='span'>Answer</summary>
       Correct answer: C
+
+      CLF-C02 Note: Renamed to Amazon S3 Glacier. S3 Glacier Instant Retrieval now offers millisecond retrieval; S3 Glacier Flexible Retrieval and Deep Archive require minutes to hours.
     </details>
 
 21. Engineers are wasting a lot of time and effort managing batch computing software in traditional data centers. Which of the following AWS services allows them to easily run thousands of batch computing jobs?
